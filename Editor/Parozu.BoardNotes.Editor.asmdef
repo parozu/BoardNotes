@@ -1,0 +1,10 @@
+{
+    "name": "Parozu.BoardNotes.Editor",
+    "references": [
+      "Parozu.BoardNotes"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
